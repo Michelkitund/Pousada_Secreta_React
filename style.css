@@ -1,0 +1,438 @@
+/* 1. Reset Básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+/* 1. Definição das Variáveis */
+:root {
+  --primary-color: #d4a373; /* Cor de destaque (Pousada) */
+  --secundario-color: #666; /*cor secundario*/
+  --text-dark: #333333; /* Cor do título */
+  --text-light: #7195cb; /* Cor dos links */
+  --bg-white: #ffffff; /* Cor do fundo do header */
+
+  --bg-rodape: #1b4d3e; /* Cor do fundo do  rodaper*/
+  --card-bg: rgba(255, 255, 255, 0.1); /* Branco com 10% de opacidade */
+  --text-white: #ffffff;
+}
+
+/* 2. Header e Container */
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* 3. Estilo do Logo */
+.logo a {
+  text-decoration: none;
+  font-size: 1.8rem;
+  color: var(--text-dark);
+  text-transform: uppercase;
+}
+.logo span {
+  color: var(--text-light);
+  font-weight: 300;
+}
+/* 4. Estilo da Navegação */
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  margin-left: 25px;
+  font-weight: 500;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+.main-nav a:hover {
+  color: var(--text-light);
+}
+.react-link img {
+  width: 40px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.react-link img:hover {
+  transform: scale(1.2);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.react-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #61dafb;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.react-link img {
+  width: 28px;
+  height: 28px;
+}
+
+.react-link:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 8px rgba(97, 218, 251, 0.6);
+}
+
+/*          BANNER                     */
+.banner {
+  width: 100%;
+  height: 90vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("assets/img-fundo.jpg"); /*escurece a imagem que estava muito clara*/
+  background-size: cover;
+  background-position: center;
+  display: flex; /* Ativa o flexbox */
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center; /* Centraliza verticalmente */
+}
+.card-central {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  padding: 40px 60px;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  color: var(--text-white);
+  max-width: 500px;
+}
+.card-central h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.card-central p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+/*         ACOMODAÇÕES                  */
+/* Configurações Gerais da Seção */
+.acomodacoes {
+  padding: 60px 20px;
+  background-color: var(--bg-white);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+.container_acomodacoes h2 {
+  font-size: 2.5rem;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+.container_acomodacoes p {
+  font-size: 1.1rem;
+  color: var(--secundario-color);
+  margin-bottom: 5px;
+}
+/* Grid de Quartos */
+.quartos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+/* Estilização do Card */
+.card {
+  background: var(--bg-white);
+  border-radius: 10px;
+  overflow: hidden;
+  width: 300px; /* Largura fixa para manter o padrão */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
+/* Foto do Quarto */
+.foto-quarto {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+}
+/* Link e Nome do Quarto */
+.link-quarto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-decoration: none;
+  color: var(--text-light);
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+.link-quarto:hover {
+  color: var(--secundario-color);
+}
+/* Ícone de Clique */
+.icone-click {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+/* Linha Decorativa */
+.linha {
+  width: 50px;
+  height: 3px;
+  background-color: var(--text-light);
+  margin-bottom: 20px;
+  border-radius: 2px;
+}
+
+/*         SEÇÃO ROTA                  */
+.rota {
+  padding: 60px 20px;
+  background-color: var(--bg-white);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+.container_rota h2 {
+  font-size: 2.5rem;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.container_rota p {
+  font-size: 1.1rem;
+  color: var(--secundario-color);
+  margin-bottom: 30px;
+}
+/* Container do Mapa */
+.mapa-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border: 5px solid #fff;
+}
+/* Ajuste do iframe para ser responsivo */
+.mapa-container iframe {
+  display: block;
+  width: 100%;
+  min-height: 400px;
+}
+
+/*           SECAO SOBRE POUSADA               */
+.container_sobre h2,
+p {
+  text-align: center;
+  margin: 1rem 0;
+}
+.sobre-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Cria 2 colunas iguais */
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+/* Estilo do Card Individual */
+.sobre-card {
+  display: flex; /* Alinha info e imagem lado a lado */
+  background: var(--bg-white);
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 180px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+.sobre-info {
+  flex: 1.5;
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.sobre-info h3 {
+  margin: 0 0 10px 0;
+  color: var(--text-light);
+  font-size: 1.25rem;
+}
+.sobre-info p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--secundario-color);
+  line-height: 1.4;
+}
+.sobre-img {
+  flex: 1; /* Espaço da imagem */
+  height: 100%;
+}
+.sobre-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*         RODAPE               */
+.rodape {
+  background-color: var(--bg-rodape);
+  color: var(--text-white);
+  padding: 50px 20px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.container_rodape {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+.footer-bloco {
+  flex: 1;
+  min-width: 250px;
+}
+.footer-bloco h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #a8dadc;
+}
+.item-contato {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+.item-contato img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1); /* Deixa ícones pretos em branco */
+}
+.item-contato p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.link-footer {
+  color: var(--text-white);
+  text-decoration: underline;
+}
+.copyright {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+/* Configurações para Celulares (Telas até 768px) */
+@media (max-width: 768px) {
+  /* 1. Header: Empilha o logo e o menu */
+  .container {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .main-nav a {
+    margin-left: 0;
+    font-size: 0.9rem;
+  }
+
+  /* 2. Banner: Ajusta o tamanho do card e das fontes */
+  .banner {
+    height: 60vh; /* Diminui a altura em telas menores */
+  }
+
+  .card-central {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .card-central h2 {
+    font-size: 1.8rem;
+  }
+
+  .card-central p {
+    font-size: 1rem;
+  }
+
+  .quartos-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .container_rota h2 {
+    font-size: 2rem;
+  }
+
+  .mapa-container iframe {
+    height: 300px; /* Mapa menor em celulares */
+  }
+
+  sobre-grid-4 {
+    grid-template-columns: 1fr; /* Em telas menores, vira uma coluna só */
+  }
+
+  .container_rodape {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .item-contato {
+    justify-content: center;
+  }
+}
+/* Ajuste fino para celulares muito pequenos (até 480px) */
+@media (max-width: 480px) {
+  .logo a {
+    font-size: 1.4rem;
+  }
+
+  .main-nav {
+    gap: 8px;
+  }
+
+  .sobre-card {
+    height: auto;
+    flex-direction: column; /* Em celulares muito pequenos, imagem vai para baixo */
+  }
+  .sobre-img {
+    height: 150px;
+  }
+}

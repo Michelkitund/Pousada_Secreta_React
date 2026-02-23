@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pousada Secreta</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Adicionado para navegação suave ao clicar nos links */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <h1 class="logo">
+          <a href="./index.html" rel="home"> Pousada <span>Secreta</span> </a>
+        </h1>
+
+        <nav class="main-nav">
+          <!-- Os links agora correspondem aos IDs abaixo -->
+          <a href="#sobre">Sobre</a>
+          <a href="#rota">Rota</a>
+          <a href="#quartos">Quartos</a>
+
+          <a href="v2/index.html" class="react-link">
+            <span>Versão</span>
+            <img src="./assets/react.png.png" alt="React" />
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="banner">
+        <div class="card-central">
+          <h2>Pousada Secreta</h2>
+          <p>A pousada reservada em Angra dos Reis</p>
+        </div>
+      </section>
+
+      <!-- ID "quartos" adicionado aqui -->
+      <section id="quartos" class="acomodacoes">
+        <div class="container_acomodacoes">
+          <h2>Seja bem-vindo(a)!</h2>
+          <p>
+            Relaxe em nossas acomodações e curta o melhor de Angra dos Reis.
+          </p>
+          <p>Temos quartos para solteiro, casal ou família.</p>
+
+          <div class="quartos-grid">
+            <!-- Card Solteiro -->
+            <div class="card">
+              <img
+                src="assets/quarto-solteiro1.jpg"
+                alt="Quarto de Solteiro"
+                class="foto-quarto"
+              />
+              <a href="assets/erroDev.html" target="_blank" class="link-quarto">
+                <img src="assets/5608.jpg" alt="Click" class="icone-click" />
+                Quarto de Solteiro
+              </a>
+              <span class="linha"></span>
+            </div>
+
+            <!-- Card Casal -->
+            <div class="card">
+              <img
+                src="assets/quarto-casal1.jpg"
+                alt="Quarto de Casal"
+                class="foto-quarto"
+              />
+              <a href="assets/erroDev.html" target="_blank" class="link-quarto">
+                <img src="assets/5608.jpg" alt="Click" class="icone-click" />
+                Quarto de Casal
+              </a>
+              <span class="linha"></span>
+            </div>
+
+            <!-- Card Família -->
+            <div class="card">
+              <img
+                src="assets/quarto-familia1.jpg"
+                alt="Quarto Família"
+                class="foto-quarto"
+              />
+              <a href="assets/erroDev.html" target="_blank" class="link-quarto">
+                <img src="assets/5608.jpg" alt="Click" class="icone-click" />
+                Quarto Família
+              </a>
+              <span class="linha"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ID "rota" adicionado aqui -->
+      <section id="rota" class="rota">
+        <div class="container_rota">
+          <h2>ROTA</h2>
+          <p>Veja como chegar até a pousada.</p>
+
+          <div class="mapa-container">
+            <!-- Dica: O iframe abaixo aponta para o Shopping Via Parque no RJ, não em Angra dos Reis -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14692.471710812997!2d-43.3641911!3d-22.9826906!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x539cb07246f0e38d!2sVia%20Parque%20Shopping!5e0!3m2!1spt-BR!2sbr!4v1612707978931!5m2!1spt-BR!2sbr"
+              width="100%"
+              height="350"
+              frameborder="0"
+              style="border: 0"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- ID "sobre" adicionado aqui -->
+      <section id="sobre" class="sobre_pousada">
+        <div class="container_sobre">
+          <h2>Sobre a pousada!</h2>
+          <p class="subtitulo">Conheça um pouco sobre nossa pousada.</p>
+
+          <div class="sobre-grid-4">
+            <div class="sobre-card">
+              <div class="sobre-info">
+                <h3>A Pousada</h3>
+                <p>
+                  A Pousada Dev dispõe de estacionamento gratuito, piscina e
+                  bar.
+                </p>
+              </div>
+              <div class="sobre-img">
+                <img src="assets/img1.jpg" alt="Pousada" />
+              </div>
+            </div>
+
+            <div class="sobre-card">
+              <div class="sobre-info">
+                <h3>Piscina</h3>
+                <p>
+                  Relaxe em nossa piscina com borda infinita e vista para o mar.
+                </p>
+              </div>
+              <div class="sobre-img">
+                <img src="assets/img2.jpg" alt="Piscina" />
+              </div>
+            </div>
+
+            <div class="sobre-card">
+              <div class="sobre-info">
+                <h3>Café da Manhã</h3>
+                <p>
+                  Um buffet completo com frutas frescas e pães artesanais todos
+                  os dias.
+                </p>
+              </div>
+              <div class="sobre-img">
+                <img src="assets/img3.jpg" alt="Café" />
+              </div>
+            </div>
+
+            <div class="sobre-card">
+              <div class="sobre-info">
+                <h3>Lazer</h3>
+                <p>
+                  Oferecemos passeios de lancha e trilhas guiadas pela região.
+                </p>
+              </div>
+              <div class="sobre-img">
+                <img src="assets/img5.jpg" alt="Lazer" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="container_rodape">
+        <div class="footer-bloco">
+          <h3>Recepção</h3>
+          <p>Nossa recepção fica aberta 24hrs.</p>
+        </div>
+
+        <div class="footer-bloco">
+          <div class="item-contato">
+            <img src="assets/icones/endereco.png" alt="Ícone Endereço" />
+            <div>
+              <p><strong>Entre em contato:</strong></p>
+              <p>Av. 123, 222 - Rio de Janeiro, RJ</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bloco">
+          <div class="item-contato">
+            <img src="assets/icones/telefone.png" alt="Ícone Telefone" />
+            <p>Cel: 55 21 00000-0000</p>
+          </div>
+        </div>
+
+        <div class="footer-bloco">
+          <div class="item-contato">
+            <img src="assets/icones/calendario.png" alt="Ícone Calendário" />
+            <p>
+              Reserva via
+              <a
+                href="https://www.booking.com"
+                target="_blank"
+                class="link-footer"
+                >Booking.com</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>
+          © Copyright - PousadaDev desenvolvido por
+          <strong>Michel Silva</strong>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
